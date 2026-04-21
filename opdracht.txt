@@ -1,0 +1,19 @@
+A(m,n)=
+n +1                          (if m = 0)
+A(m-1, 1)                   (if m > 0 and n = 0)
+A(m-1, A(m, n-1))      (if m > 0 and n > 0)
+
+Step 1:
+Implement the Ackermann function. (you can start naively)
+
+Step 2:
+See which values of m and n compute and which do not. (either due to a crash or long run-time)
+
+Step 3:
+Think of ways to improve your implementation and repeat from step 1 until you do not want to continue any more.
+
+Report:
+1. What is the highest value your implementation was able to compute?
+2. What is the corresponding runtime?
+3. What individual improvements have you made through your different implementations and how significant were they?
+4. What limitations did you face? Which did you overcome and how? Which did you not overcome? Which can and cannot be overcome?
